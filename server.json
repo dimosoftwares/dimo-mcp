@@ -1,7 +1,8 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "ir.dimosoftwares/imagine",
-  "description": "Generate images, video, natural Persian & multilingual speech (TTS), and music with dozens of AI models via Dimo Imagine, auto-saved to Dimo Cloud Storage.",
+  "title": "Dimo Imagine",
+  "description": "Generate AI images, video, Persian & multilingual TTS, and music via Dimo Imagine.",
   "version": "1.0.0",
   "websiteUrl": "https://dimosoftwares.ir/imagine/connect/",
   "repository": {
